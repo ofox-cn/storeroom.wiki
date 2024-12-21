@@ -1,5 +1,5 @@
-Method and system of using a wireless link in the backhaul connection
-https://patentimages.storage.googleapis.com/88/00/7a/d29557a4e32e79/US7948942.pdf
+Input from a soft keyboard on a touchscreen display
+https://patentimages.storage.googleapis.com/3f/9c/f4/47757d5de8fc56/US8949731.pdf
 
 Accessing virtual desktops via image scanning
 https://patentimages.storage.googleapis.com/eb/a5/5d/64807b948c0255/US9516020.pdf
@@ -40,9 +40,6 @@ https://patentimages.storage.googleapis.com/b0/ad/ca/57ca750a717077/US2019002612
 Printing ink consumption estimation
 https://patentimages.storage.googleapis.com/af/f3/d5/56b50b412c5daa/US11741325.pdf
 
-Input from a soft keyboard on a touchscreen display
-https://patentimages.storage.googleapis.com/3f/9c/f4/47757d5de8fc56/US8949731.pdf
-
 Access control in the remote device of network redirector
 https://patentimages.storage.googleapis.com/3e/55/bf/8e2908b9f56921/US20210014334A1.pdf
 
@@ -73,3 +70,5 @@ https://patentimages.storage.googleapis.com/26/80/34/8881c1fea13d3e/US2022022201
 Document printing in a virtualized computing environment
 https://patentimages.storage.googleapis.com/86/ac/25/0dd7ce76ddcf3d/US11960779.pdf
 
+Method and system of using a wireless link in the backhaul connection
+https://patentimages.storage.googleapis.com/88/00/7a/d29557a4e32e79/US7948942.pdf
