@@ -43,3 +43,33 @@ https://patentimages.storage.googleapis.com/af/f3/d5/56b50b412c5daa/US11741325.p
 Input from a soft keyboard on a touchscreen display
 https://patentimages.storage.googleapis.com/3f/9c/f4/47757d5de8fc56/US8949731.pdf
 
+Access control in the remote device of network redirector
+https://patentimages.storage.googleapis.com/3e/55/bf/8e2908b9f56921/US20210014334A1.pdf
+
+Feature-based flow control in remote computing environments
+https://patentimages.storage.googleapis.com/be/47/32/6b9587680c5700/US20230185504A1.pdf
+
+Print content auditing during printer redirection in virtual desktop environments
+https://patentimages.storage.googleapis.com/00/ba/7f/f18789c2f019d8/US11803341.pdf
+
+Local printing of print data generated during nested remote desktop sessions
+https://patentimages.storage.googleapis.com/38/9f/7a/2db3a67dfae25b/US10795616.pdf
+
+Cache management in a printing system in a virtualized computing environment
+https://patentimages.storage.googleapis.com/ea/e9/99/5446543d3daef1/US11573755.pdf
+
+Economic printing mode with font information modification
+https://patentimages.storage.googleapis.com/3b/12/7b/eb8b0e7f8d6c6d/US11755258.pdf
+
+Adding a watermark on a document for printing in a virtual desktop infrastructure (vdi) environment
+https://patentimages.storage.googleapis.com/20/a2/50/b549d2be442ca9/US20240241678A1.pdf
+
+Method to improve copy performance of client drive redirection with per-thread merged input/output
+https://patentimages.storage.googleapis.com/51/d4/45/9a10adab776c41/US20240028513A1.pdf
+
+Print driver store for redirection printing in a virtualized computing environment
+https://patentimages.storage.googleapis.com/26/80/34/8881c1fea13d3e/US20220222019A1.pdf
+
+Document printing in a virtualized computing environment
+https://patentimages.storage.googleapis.com/86/ac/25/0dd7ce76ddcf3d/US11960779.pdf
+
